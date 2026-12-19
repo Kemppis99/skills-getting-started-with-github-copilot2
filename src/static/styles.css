@@ -171,8 +171,17 @@ section h3 {
 
 .participants-list {
   list-style: none;
+  list-style-type: none;
   margin: 0;
+  padding: 0;
   color: #555;
+}
+
+.participants-list li,
+.participants-list li::marker {
+  list-style: none;
+  list-style-type: none;
+  content: "";
 }
 
 .participants-list .participant-item {

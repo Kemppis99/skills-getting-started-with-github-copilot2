@@ -55,13 +55,13 @@ activities = {
         "description": "Practice volleyball skills and compete in school matches",
         "schedule": "Mondays and Thursdays, 4:00 PM - 6:00 PM",
         "max_participants": 18,
-        "participants": []
+        "participants": ["sophia.lee@mergington.edu", "ethan.kim@mergington.edu"]
     },
     "Track and Field": {
         "description": "Train for running, jumping, and throwing events",
         "schedule": "Tuesdays and Fridays, 3:30 PM - 5:00 PM",
         "max_participants": 25,
-        "participants": []
+        "participants": ["maya.patel@mergington.edu", "lucas.brown@mergington.edu"]
     },
     "Drama Club": {
         "description": "Explore acting, stagecraft, and theatrical productions",
@@ -79,13 +79,13 @@ activities = {
         "description": "Develop musicianship and perform in concerts",
         "schedule": "Tuesdays and Thursdays, 3:30 PM - 5:00 PM",
         "max_participants": 24,
-        "participants": []
+        "participants": ["zoe.williams@mergington.edu", "leo.jones@mergington.edu"]
     },
     "Photography Club": {
         "description": "Learn photography techniques and create visual stories",
         "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
         "max_participants": 16,
-        "participants": []
+        "participants": ["nora.garcia@mergington.edu", "owen.miller@mergington.edu"]
     },
     "Debate Team": {
         "description": "Practice public speaking and compete in debate tournaments",
@@ -103,49 +103,49 @@ activities = {
         "description": "Solve challenging problems and prepare for math competitions",
         "schedule": "Mondays, 3:30 PM - 5:00 PM",
         "max_participants": 20,
-        "participants": []
+        "participants": ["lily.anderson@mergington.edu", "caleb.thomas@mergington.edu"]
     },
     "Robotics Club": {
         "description": "Design, build, and program robots for competitions",
         "schedule": "Thursdays, 3:30 PM - 5:30 PM",
         "max_participants": 18,
-        "participants": []
+        "participants": ["ava.rodriguez@mergington.edu", "noah.wilson@mergington.edu"]
     },
     "Baseball Team": {
         "description": "Practice baseball skills and compete against other schools",
         "schedule": "Mondays and Wednesdays, 4:00 PM - 6:00 PM",
         "max_participants": 20,
-        "participants": []
+        "participants": ["jackson.moore@mergington.edu", "emma.taylor@mergington.edu"]
     },
     "Swimming Team": {
         "description": "Train in swimming techniques and compete at meets",
         "schedule": "Tuesdays and Thursdays, 3:30 PM - 5:00 PM",
         "max_participants": 18,
-        "participants": []
+        "participants": ["mia.jackson@mergington.edu", "henry.white@mergington.edu"]
     },
     "Creative Writing Club": {
         "description": "Write fiction and poetry and share work with fellow writers",
         "schedule": "Mondays, 3:30 PM - 5:00 PM",
         "max_participants": 16,
-        "participants": []
+        "participants": ["isla.harris@mergington.edu", "eli.martin@mergington.edu"]
     },
     "Ceramics Studio": {
         "description": "Explore hand-building, wheel throwing, and ceramic design",
         "schedule": "Wednesdays, 3:30 PM - 5:30 PM",
         "max_participants": 14,
-        "participants": []
+        "participants": ["grace.clark@mergington.edu", "theo.lewis@mergington.edu"]
     },
     "Astronomy Club": {
         "description": "Study celestial objects and observe the night sky",
         "schedule": "Fridays, 6:00 PM - 8:00 PM",
         "max_participants": 20,
-        "participants": []
+        "participants": ["ruby.walker@mergington.edu", "samuel.hall@mergington.edu"]
     },
     "Model United Nations": {
         "description": "Research global issues and practice diplomatic debate",
         "schedule": "Thursdays, 3:30 PM - 5:00 PM",
         "max_participants": 24,
-        "participants": []
+        "participants": ["chloe.young@mergington.edu", "daniel.king@mergington.edu"]
     }
 }
 
@@ -170,12 +170,6 @@ def signup_for_activity(activity_name: str, email: str):
     # Get the specific activity
     activity = activities[activity_name]
 
-# Validate student is not already signed up
-    if email in activity["participants"]:
-        raise HTTPException(status_code=400, detail="Student already signed up for this activity")          
-
-
-
     # Add student
     activity["participants"].append(email)
     return {"message": f"Signed up {email} for {activity_name}"}
@@ -191,5 +185,5 @@ def unregister_from_activity(activity_name: str, email: str):
     if email not in activity["participants"]:
         raise HTTPException(status_code=404, detail="Student is not signed up for this activity")
 
-    activity["participants"].remove(email)
+    activity["participants"] = [participant for participant in activity["participants"] if participant != email]
     return {"message": f"Unregistered {email} from {activity_name}"}
