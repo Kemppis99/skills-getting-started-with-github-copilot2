@@ -51,6 +51,18 @@ activities = {
         "max_participants": 15,
         "participants": ["ava@mergington.edu", "mia@mergington.edu"]
     },
+    "Volleyball Team": {
+        "description": "Practice volleyball skills and compete in school matches",
+        "schedule": "Mondays and Thursdays, 4:00 PM - 6:00 PM",
+        "max_participants": 18,
+        "participants": []
+    },
+    "Track and Field": {
+        "description": "Train for running, jumping, and throwing events",
+        "schedule": "Tuesdays and Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 25,
+        "participants": []
+    },
     "Drama Club": {
         "description": "Explore acting, stagecraft, and theatrical productions",
         "schedule": "Mondays and Thursdays, 3:30 PM - 5:00 PM",
@@ -63,6 +75,18 @@ activities = {
         "max_participants": 18,
         "participants": ["amelia@mergington.edu", "ethan@mergington.edu"]
     },
+    "Music Ensemble": {
+        "description": "Develop musicianship and perform in concerts",
+        "schedule": "Tuesdays and Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 24,
+        "participants": []
+    },
+    "Photography Club": {
+        "description": "Learn photography techniques and create visual stories",
+        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": []
+    },
     "Debate Team": {
         "description": "Practice public speaking and compete in debate tournaments",
         "schedule": "Tuesdays, 3:30 PM - 5:00 PM",
@@ -74,6 +98,18 @@ activities = {
         "schedule": "Fridays, 3:30 PM - 5:00 PM",
         "max_participants": 20,
         "participants": ["charlotte@mergington.edu", "henry@mergington.edu"]
+    },
+    "Math Olympiad": {
+        "description": "Solve challenging problems and prepare for math competitions",
+        "schedule": "Mondays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
+        "participants": []
+    },
+    "Robotics Club": {
+        "description": "Design, build, and program robots for competitions",
+        "schedule": "Thursdays, 3:30 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": []
     }
 }
 
