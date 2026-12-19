@@ -28,6 +28,89 @@ header h1 {
   margin-bottom: 10px;
 }
 
+.header-title-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.header-title-row h1 {
+  margin: 0;
+}
+
+.tools-menu {
+  position: relative;
+}
+
+.tools-button {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+}
+
+.tools-button:hover,
+.tools-button[aria-expanded="true"] {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.tools-button svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tools-panel {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 190px;
+  padding: 10px;
+  text-align: left;
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.tools-panel strong {
+  display: block;
+  padding: 4px 8px 8px;
+  color: #1a237e;
+}
+
+.tools-panel button {
+  display: block;
+  width: 100%;
+  margin: 2px 0;
+  padding: 8px;
+  text-align: left;
+  background: transparent;
+  color: #333;
+  border-radius: 5px;
+}
+
+.tools-panel button:hover {
+  background: #eef1ff;
+  color: #1a237e;
+}
+
+header h2 {
+  margin-top: 8px;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;
@@ -72,6 +155,70 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.participants-section h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 15px;
+}
+
+.participants-list {
+  list-style: none;
+  margin: 0;
+  color: #555;
+}
+
+.participants-list .participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+}
+
+.participants-list .participant-item span {
+  overflow-wrap: anywhere;
+}
+
+.participants-list .no-participants {
+  padding: 2px 0;
+  font-style: italic;
+  color: #777;
+}
+
+.delete-participant {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  background: #fff;
+  color: #c62828;
+  border: 1px solid #ef9a9a;
+  border-radius: 50%;
+}
+
+.delete-participant:hover {
+  background: #ffebee;
+  color: #b71c1c;
+}
+
+.delete-participant svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .form-group {
