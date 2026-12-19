@@ -110,6 +110,42 @@ activities = {
         "schedule": "Thursdays, 3:30 PM - 5:30 PM",
         "max_participants": 18,
         "participants": []
+    },
+    "Baseball Team": {
+        "description": "Practice baseball skills and compete against other schools",
+        "schedule": "Mondays and Wednesdays, 4:00 PM - 6:00 PM",
+        "max_participants": 20,
+        "participants": []
+    },
+    "Swimming Team": {
+        "description": "Train in swimming techniques and compete at meets",
+        "schedule": "Tuesdays and Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 18,
+        "participants": []
+    },
+    "Creative Writing Club": {
+        "description": "Write fiction and poetry and share work with fellow writers",
+        "schedule": "Mondays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": []
+    },
+    "Ceramics Studio": {
+        "description": "Explore hand-building, wheel throwing, and ceramic design",
+        "schedule": "Wednesdays, 3:30 PM - 5:30 PM",
+        "max_participants": 14,
+        "participants": []
+    },
+    "Astronomy Club": {
+        "description": "Study celestial objects and observe the night sky",
+        "schedule": "Fridays, 6:00 PM - 8:00 PM",
+        "max_participants": 20,
+        "participants": []
+    },
+    "Model United Nations": {
+        "description": "Research global issues and practice diplomatic debate",
+        "schedule": "Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 24,
+        "participants": []
     }
 }
 
